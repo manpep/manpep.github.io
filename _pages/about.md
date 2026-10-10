@@ -11,8 +11,6 @@ I hold a BA in History, a BA in Philosophy, an MA in Modern and Contemporary His
 
 Additionally, I have worked as a freelance author, researcher, and editor for remarkable institutions and companies for over a decade. Apart from my scholarly activities, several of my articles are addressed to the public and published in magazines, sites, and newspapers. I am also the author of 12 books - none of them is a best-seller. 
 
-In my free time, I practice calisthenics and play chess (or watch hilarious videos with dogs on YouTube). 
-
 I state that I write "sine ira et studio," but no one believes me.  
 
 On this website, you can find more about what I'm up to, explore my latest publications, and delve into topics that interest me. Occasionally, I'll share my thoughts or anything intriguing that captures my attention.  
