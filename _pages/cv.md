@@ -26,6 +26,8 @@ redirect_from:
 
 **Scholarships**
 ======
+* 2026-2027: SYLFF Research Grant.
+* 2026-2027: Kapodistrias Residential Fellowship.
 * 2021-2022: Ryoichi Sasakawa Young Leaders Fellowship Fund (SYLFF).
 *	2022: CIVIS scholarship for participation in the Summer School “Going Public”, organized by the University of Tübingen. 
 *	2016-2017: Scholarship from the Greek State Scholarships Foundation.
