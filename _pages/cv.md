@@ -35,13 +35,16 @@ redirect_from:
 **Work experience**
 ======
 _Academic appointments_
+  * 2026-present: National and Kapodistrian University of Athens.
+    - Position: Postdoctoral Researcher.
+    -	Research topic: “Minority Belonging and State Formation in Postwar Greece (1945-1967)”. 
   * 2026-present: Council on International Educational Exchange.
     - Position: Visiting Professor.
     -	Courses: Greece-Past and Present; Mediterranean Myths and Mythology. 
  * 2025-2026: Panteion University.
     - Position: Adjunct Lecturer.
     -	Courses: History of the Greek-Albanian relations during the decade of 1940; Post-war Balkan History (1945-1989). 
-  * 2025-present: University of the Peloponnese.
+  * 2025-2026: University of the Peloponnese.
     - Position: Visiting Research Fellow. 
     - Research topic: “The role of organizations of expatriate people of Northern Epirus in shaping Greek foreign policy (1945-1997)”.
   * 2024-present: NATO Defence College.
@@ -87,6 +90,7 @@ _Research_
   - _Heroes and Philoctetes_, Apopseis, Athens 2016 [in Greek].
 
 * **Articles in academic journals**
+  - "Austria-Hungary and the Northern Epirus Question, 1912-1918", Demetrios N. Christodoulou (ed.), _Parallel Lives. Greece and Austria (1699-1945)_, Heeresgeschichtliches Museum and Hellenic Commission for Military History, Vienna 2026, pp. 119-130.
   - “Anti-American and Anti-British Sentiment in Greece (1955-1959)”, _Open Journal for Studies in History_, 2026, vol. 9 (1), pp. 1-10.
   - "Nikolaos Plastiras’ Governments and the Greek-American Relations (1950-1952)”, _Athens Journal of History_, October 2025, vol. 11 (4), pp. 281-296.
   - “The Greek-Albanian Relations During the Interwar Period (1918 – 1939)”, _Open Journal for Studies in History_, 2025, vol. 8 (1), pp. 11-20.
