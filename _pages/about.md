@@ -18,6 +18,10 @@ On this website, you can find more about what I'm up to, explore my latest publi
 
 News
 ======
+**October 2026:** I was appointed as a Postdoctoral Researcher at the National and Kapodistrian University of Athens.
+
+**September 2026:** I was awarded the SYLFF Research Grant (SRG) for the 2026-2027 academic year.
+
 **September 2026:** I was awarded the Kapodistrias Residential Fellowship for the 2026-2027 academic year.
 
 **September 2026:** I presented my paper “Education, Minority Rights, and State Policy: Greek Minority Schools in Albania and the “School Issue” of 1933–1935”, at the _1st International Scientific Conference “From the History of Education: Education and Pedagogy Between the Two World Wars_.
