@@ -76,14 +76,13 @@ _Research_
 **Publications**
 ======
 * **Books**
+  - _Georgios Grivas, EOKA B’, and the Greek Junta. Insurgency, Political Rivalry and Cold War Geopolitics in Cyprus, 1967–1974_, Grin Verlag, Munich 2026.
   - _25 years of Metro Athens_, STASY, Athens 2025.
   - (With Nikos Giannopoulos, Dimitrios Kitsos, Nikos Balatsos, Kostas Papadimitriou, Claire Tsakiri, and Giorgos Tsiakalos), _2nd Corps_, Hellenic Army General Staff, Athens 2024 [in Greek].
   - (With Elena Sokratous), _DYPA. Past, Present, and Future_, GK Media Publishing, Athens 2023 [in Greek].  
   - (With Theodoros Dimopoulos, Francesco Priccolo, and Ioannis Varsamis), _Operation Primavera (March 1941)_, Govostis, Athens 2023 [in Greek]. 
   - (With Nikos Giannopoulos, and Giorgos Tsiakalos), _4th Corps_, Hellenic Army General Staff, Athens 2023 [in Greek].  
   - (With Dimitrios Kitsos, and Giorgos Tsiakalos), _3rd Corps_, Hellenic Army General Staff, Athens 2022 [in Greek].
-  - _The Second Balkan War. Rare photos from the Greek Press_, Kindle edition, 2020.
-  - _Digenis and the Junta_, storia95, Athens 2020 [in Greek].
   - _Dunkirk 1940_, Gnomon Publications, Athens 2019 [in Greek].
   - _The Battle of Malta 1940-42_, Gnomon Publications, Athens 2018 [in Greek].
   - _Fighting in Western Greece (1942-1944)_, Bookstars, Athens 2016 [in Greek].

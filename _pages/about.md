@@ -18,6 +18,10 @@ On this website, you can find more about what I'm up to, explore my latest publi
 
 News
 ======
+**November 2026:** My book _Georgios Grivas, EOKA B’, and the Greek Junta_ was published via Grin Verlag.
+
+**October 2026:** My article “Austria-Hungary and the Northern Epirus Question, 1912-1918” was published in Demetrios N. Christodoulou (ed.), Parallel Lives. Greece and Austria (1699-1945) (Vienna: Heeresgeschichtliches Museum and Hellenic Commission for Military History, 2026).
+
 **October 2026:** I was appointed as a Postdoctoral Researcher at the National and Kapodistrian University of Athens.
 
 **September 2026:** I was awarded the SYLFF Research Grant (SRG) for the 2026-2027 academic year.
