@@ -18,6 +18,8 @@ On this website, you can find more about what I'm up to, explore my latest publi
 
 News
 ======
+**December 2026:** My book _The Guerrilla Warfare in Greece (1821–1959)_ was published by Govostis Publications.
+
 **November 2026:** My book _Georgios Grivas, EOKA B’, and the Greek Junta_ was published via Grin Verlag.
 
 **October 2026:** My article “Austria-Hungary and the Northern Epirus Question, 1912-1918” was published in Demetrios N. Christodoulou (ed.), Parallel Lives. Greece and Austria (1699-1945) (Vienna: Heeresgeschichtliches Museum and Hellenic Commission for Military History, 2026).

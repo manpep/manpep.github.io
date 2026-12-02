@@ -76,6 +76,7 @@ _Research_
 **Publications**
 ======
 * **Books**
+  - _The Guerrilla Warfare in Greece (1821–1959): From the Revolutionaries of 1821 to the EOKA Fighters_, Govostis Publcations, Athens 2026 [in Greek].
   - _Georgios Grivas, EOKA B’, and the Greek Junta. Insurgency, Political Rivalry and Cold War Geopolitics in Cyprus, 1967–1974_, Grin Verlag, Munich 2026.
   - _25 years of Metro Athens_, STASY, Athens 2025.
   - (With Nikos Giannopoulos, Dimitrios Kitsos, Nikos Balatsos, Kostas Papadimitriou, Claire Tsakiri, and Giorgos Tsiakalos), _2nd Corps_, Hellenic Army General Staff, Athens 2024 [in Greek].
